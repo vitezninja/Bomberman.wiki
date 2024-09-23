@@ -10,19 +10,19 @@ Welcome to the Multiplayer Bomberman game information page. This page provides d
 2. **Power-ups**  
 Power-ups are essential items that provide players with special abilities or enhancements. The power-ups available in the game include:
    - **Extra Bombs**: Increases the number of bombs a player can place at once.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/MoreBombsBuff.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/MoreBombsBuff.png" alt="Extra Bombs" width="50">
    - **Bomb Range**: Increases the explosion range of bombs.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/BombRangeBuff.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/BombRangeBuff.png" alt="Bomb Range" width="50">
    - **Speed Boost**: Increases the player’s movement speed.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/SpeedBuff.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/SpeedBuff.png" alt="Speed Boost" width="50">
    - **Detonator**: Allows manual detonation of bombs.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/DetonatorBuffA.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/DetonatorBuffA.png" alt="Detonator" width="50">
    - **Ghost**: Enables passing through walls and bombs for a limited time.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/GhostBuff.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/GhostBuff.png" alt="Ghost" width="50">
    - **Invincibility**: Gives the player a brief invincibility to damage.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/InvincibilityBuff.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/InvincibilityBuff.png" alt="Invincibility" width="50">
    - **Box**: Allows the player to place breakeble boxes that can't spawn power-ups.
-     ![](https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/BoxBuff.png)
+     <img src="https://github.com/vitezninja/Bomberman/blob/master/Assets/Potions/BoxBuff.png" alt="Box" width="50">
 3. **Destructible Environment**
 Players can destroy soft walls and obstacles using bombs, which may reveal hidden power-ups or provide a strategic advantage.
 4. **Multiplayer Lobby**
